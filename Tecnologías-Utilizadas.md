@@ -77,7 +77,23 @@ Elegimos Tailwind CSS por todas las funcionalidades que se ofrecen así mismo se
 6. Buena documentación para el aprendizaje
 
 
-# Typescript
+# TypeScript 
+
+
+
+<table>
+  <tr>
+<td align="center"> <img align="center" src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Typescript_logo_2020.svg/300px-Typescript_logo_2020.svg.png" alt="typescript logo" width="100" /></td>		
+  </tr> 
+<tr>
+	<td align="center"><b> TypeScript </b></td>
+
+  </tr>
+</table>
+
+
+
+
 
 ## ¿Qué es?
 TypeScript (TS) es un lenguaje de programación construido a un nivel superior de JavaScript (JS). Esto quiere decir que TypeScript dota al lenguaje de varias características adicionales que hacen que podamos escribir código con menos errores, más sencillo, coherente y fácil de probar, en definitiva, más limpio y sólido.
