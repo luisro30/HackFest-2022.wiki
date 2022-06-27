@@ -1,1 +1,1 @@
-![](https://github.com/luisro30/imagenes/blob/main/Equipo%20pradium%20(1).png?raw=true)
+![](https://github.com/luisro30/imagenes/blob/main/Equipo%20pradium%20(2).png?raw=true)
